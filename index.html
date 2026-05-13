@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Everyone's a Wally</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+    #border {
+      background: rgb(0, 0, 215);
+      padding: 32px;
+      display: inline-block;
+    }
+    #screen {
+      display: block;
+      width: 768px;
+      height: 576px;
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+    }
+  </style>
+</head>
+<body>
+  <div id="border">
+    <canvas id="screen" width="256" height="192"></canvas>
+  </div>
+  <script type="module" src="engine.js"></script>
+</body>
+</html>
